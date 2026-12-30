@@ -25,7 +25,7 @@ from "https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js";
 
 
 const firebaseConfig = {
-  apiKey: "AIzaSyB9FhVg5fzw18luwnrvu-X9pDdyl_SanP4",
+  apiKey: "AIzaSyB9FhVg5fzw18luwnrvu-X9pDdyl_SanP",
   authDomain: "revoutpaywallet.firebaseapp.com",
   databaseURL: "https://revoutpaywallet-default-rtdb.firebaseio.com",
   projectId: "revoutpaywallet",
